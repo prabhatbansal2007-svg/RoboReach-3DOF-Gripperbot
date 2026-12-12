@@ -12,4 +12,4 @@
 - **Tools:** Onshape (3D CAD), Arduino IDE / C++
 
 ## Media & Demo
-![3-DOF Robotic Gripper CAD Assembly](docs/assembly_preview.png)
+![3-DOF Robotic Gripper CAD Assembly](docs/final_assembly(2).png)
