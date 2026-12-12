@@ -1,15 +1,21 @@
-# RoboReach-3DOF-Gripperbot
-3-DOF 4-servo robotic gripper bot built for Techfest IIT Bombay (Onshape CAD + ESP32 PWM firmware).
+# RoboReach — 3-DOF Robotic Arm & Gripper
 
-# My Contributions
-- **Mechanical & CAD Design:** Modeled the complete 4-DOF manipulator arm and gripper assembly in **Onshape** for PLA 3D printing.
-- **Embedded Firmware:** Wrote the foundational **ESP32 (C++)** PWM control logic for multi-servo actuation and FlySky receiver channel mapping.
+3-DOF (4-servo) robotic manipulator arm and parallel-jaw gripper built by the IIT Mandi Robotronics contingent for **Techfest, IIT Bombay (Dec 2026)**.
+
+![3-DOF Robotic Gripper CAD Assembly](<docs/final_assembly(2).png>)
+
+## Overview
+- **Mechanical & CAD Design:** Complete 3-DOF manipulator arm, locked base mount, and parallel-jaw gripper assembly modeled in **Onshape** for PLA 3D printing (`cad/`).
+- **Embedded Firmware:** Non-blocking **ESP32 (C++)** interrupt-driven PWM control firmware for 4-servo actuation (Shoulder, Elbow, Wrist, Claw) with FlySky receiver channel mapping, deadband filtering, and velocity ramping (firmware).
 
 ## Hardware & Tech Stack
 - **Microcontroller:** ESP32
-- **Actuators:** 4x Servo Motors (MG996R / MG995 / MG90S) + DC Drive Motors (L298N H-Bridge)
+- **Actuators:** 4x Servo Motors (MG996R / MG995 / MG90S)
 - **Control & Power:** FlySky 6-Channel PWM Receiver, 12V LiPo Battery + Buck Converter
 - **Tools:** Onshape (3D CAD), Arduino IDE / C++
 
-## Media & Demo
-![3-DOF Robotic Gripper CAD Assembly](docs/final_assembly(2).png)
+## Repository Structure
+- (cad/) — Exported `.stl` 3D printable and engineering CAD files.
+- (firmware/) — ESP32 C++ interrupt-driven PWM servo control code.
+- (docs/) — Isometric CAD renders and assembly views.
+
