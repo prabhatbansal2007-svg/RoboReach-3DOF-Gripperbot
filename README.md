@@ -5,7 +5,7 @@
 ![3-DOF Robotic Gripper CAD Assembly](<docs/final_assembly(2).png>)
 
 ## Overview
-- **Mechanical & CAD Design:** Complete 3-DOF manipulator arm, locked base mount, and parallel-jaw gripper assembly modeled in **Onshape** for PLA 3D printing (`cad/`).
+- **Mechanical & CAD Design:** Complete 3-DOF manipulator arm, locked base mount, and parallel-jaw gripper assembly modeled in **Onshape** for PLA 3D printing (`CAD/`).
 - **Embedded Firmware:** Non-blocking **ESP32 (C++)** interrupt-driven PWM control firmware for 4-servo actuation (Shoulder, Elbow, Wrist, Claw) with FlySky receiver channel mapping, deadband filtering, and velocity ramping (firmware).
 
 ## Hardware & Tech Stack
