@@ -15,7 +15,7 @@
 - **Tools:** Onshape (3D CAD), Arduino IDE / C++
 
 ## Repository Structure
-- [`cad/`](cad/) — Exported `.stl`  3D printable and engineering CAD files.
+- [`CAD/`](CAD/) — Exported `.stl`  3D printable and engineering CAD files.
 - [`firmware/`](firmware/) — ESP32 C++ interrupt-driven PWM servo control code.
 - [`docs/`](docs/) — Isometric CAD renders and assembly views.
 
