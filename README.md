@@ -12,4 +12,4 @@
 - **Tools:** Onshape (3D CAD), Arduino IDE / C++
 
 ## Media & Demo
-*(Add a screenshot of your Onshape CAD model and a photo/video of the bot after Techfest)*
+![3-DOF Robotic Gripper CAD Assembly](docs/assembly_preview.png)
